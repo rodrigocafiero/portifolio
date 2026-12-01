@@ -1,4 +1,4 @@
-# Plan — Rodrigo Cafiero UX/UI Portfolio
+# Plan — Rodrigo Lanzadera UX/UI Portfolio
 
 ## Scope and content
 The entire website interface and metadata remain in English. Preserve Rodrigo’s supplied biography, title, and tagline exactly; all contact links point to his LinkedIn profile.
@@ -15,7 +15,7 @@ Keep the public Figma prototype action. Use the same single-column detail-page l
 The prototype destination is `https://www.figma.com/proto/PY4dTAmWGvYdkQh7edr8O4/Memberlift---Vocalmeet?page-id=28%3A50&node-id=107-3400&viewport=-13638%2C-3936%2C0.25&t=qewCIVVuJ27e1nJJ-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1275%3A89876`.
 
 ## Visual direction and implementation
-Retain the established Rexon-inspired charcoal/mint visual system, image-led cards, and editorial type. Keep Rodrigo’s supplied beach portrait complete and uncropped in its original 2:3 frame; mint squares behind it move subtly on hover and honor reduced-motion preferences. The wordmark is “Rodrigo Cafiero” preceded by one mint dot.
+Retain the established Rexon-inspired charcoal/mint visual system, image-led cards, and editorial type. Keep Rodrigo’s supplied beach portrait complete and uncropped in its original 2:3 frame; mint squares behind it move subtly on hover and honor reduced-motion preferences. The wordmark is “Rodrigo Lanzadera” preceded by one mint dot.
 
 The project is a static React/TypeScript/Vite site. `client/src/data/portfolioProjects.ts` stores typed project text, nested sections, images, and external links; `Home.tsx` renders the landing page; `PortfolioDetail.tsx` renders dynamic case routes; `index.css` defines the responsive layout and structured Vocalmeet content. `client/public/manus-routes.json` declares `/` and `/portfolio/:slug`. A static `/portfolio/*` fallback supports direct case URLs after future publication. The website must not be published unless explicitly requested.
 
@@ -40,7 +40,7 @@ Set every `<p>` element across the website to 16px on desktop and mobile, overri
 
 
 ## Internal page text and wordmark
-Keep case-study body copy at 16px on desktop and mobile, including paragraphs, list items, and Role/Tools field labels and values. Display the existing “Rodrigo Cafiero” header wordmark in uppercase without changing its text content or the other navigation labels.
+Keep case-study body copy at 16px on desktop and mobile, including paragraphs, list items, and Role/Tools field labels and values. Display the existing “Rodrigo Lanzadera” header wordmark in uppercase without changing its text content or the other navigation labels.
 
 
 ## Pipedrive benchmark image

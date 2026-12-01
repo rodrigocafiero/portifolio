@@ -1,11 +1,11 @@
-# TODO — Rodrigo Cafiero UX/UI Portfolio
+# TODO — Rodrigo Lanzadera UX/UI Portfolio
 
 - [x] **Portfolio foundation and visual direction**
   - Personal UX/UI portfolio adapted from the supplied Rexon reference at `https://www.hiveart.xyz/rexon/rexon/index.html`, using the responsive charcoal/mint visual system.
 
 - [x] **English interface, supplied biography, and LinkedIn contacts**
   - Keep the entire interface and metadata in English.
-  - Use the supplied “Hi, I’m Rodrigo Cafiero”, “UI/UX Designer”, and “Designers, Interactive Design, User experience and Wireframing” text.
+  - Use the supplied “Hi, I’m Rodrigo Lanzadera”, “UI/UX Designer”, and “Designers, Interactive Design, User experience and Wireframing” text.
   - Preserve verbatim: “UI/UX Designer with over 10 years of experience in creating intuitive and scalable interfaces, combining visual design, usability, and accessibility to enhance digital product conversion. Specialist in Design Systems, Interactive Prototyping, Usability Testing, and Motion Design, working on projects for mobile apps, web platforms, and internal systems. Extensive experience in the financial, healthcare, and technology sectors, ensuring consistency and efficiency in user experience. Advanced proficiency in Figma, Adobe XD, Sketch, Design Thinking, Lean UX, HTML, and CSS, along with agile practices for digital product development. Open to challenges as a Lead UI Designer or Senior Analyst, with a preference for remote opportunities.”
   - All contact links point to Rodrigo’s LinkedIn: `https://www.linkedin.com/in/rodrigo-cafiero/`.
 
@@ -16,7 +16,7 @@
 
 - [x] **Full portrait treatment and wordmark**
   - Use Rodrigo’s supplied beach portrait in the complete original 2:3 frame, with animated mint-green squares behind it.
-  - The wordmark contains only “Rodrigo Cafiero”, preceded by a mint dot.
+  - The wordmark contains only “Rodrigo Lanzadera”, preceded by a mint dot.
 
 - [x] **Dynamic detail routing and static fallback**
   - Register `/portfolio/:slug` in Wouter and `client/public/manus-routes.json`, and configure the static `/portfolio/*` fallback for case URLs. Do not publish unless requested.
@@ -44,7 +44,7 @@
   - Use 16px for body text on every internal portfolio page on desktop and mobile, including content lists, Role/Tools field labels and values, and every `<li>` element throughout the site.
 
 - [x] **Uppercase header wordmark**
-  - Display the existing “Rodrigo Cafiero” name in the main header logo in uppercase; preserve the existing name, mint dot and other navigation labels.
+  - Display the existing “Rodrigo Lanzadera” name in the main header logo in uppercase; preserve the existing name, mint dot and other navigation labels.
 
 - [x] **Vocalmeet: supplied Pipedrive benchmark image**
   - Place the supplied `Piperdrive.png` immediately before the “Pipedrive: Productivity and Clarity in CRM” heading in the Discovery benchmark content; preserve the image proportions and all existing text and subsection order.

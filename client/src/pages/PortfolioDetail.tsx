@@ -107,8 +107,8 @@ export default function PortfolioDetail() {
   const project = matched ? portfolioProjects.find((item) => item.slug === params?.slug) : undefined;
 
   useEffect(() => {
-    document.title = project ? `${project.title} — Rodrigo Cafiero` : "Portfolio — Rodrigo Cafiero";
-    return () => { document.title = "Rodrigo Cafiero — UX/UI Designer"; };
+    document.title = project ? `${project.title} — Rodrigo Lanzadera` : "Portfolio — Rodrigo Lanzadera";
+    return () => { document.title = "Rodrigo Lanzadera — UX/UI Designer"; };
   }, [project]);
 
   if (!project) {
@@ -132,9 +132,9 @@ export default function PortfolioDetail() {
   return (
     <main className={`portfolio-detail-page${isVocalmeet ? " portfolio-detail-page-vocalmeet" : ""}${isTimSmartBriefing ? " portfolio-detail-page-tim-smart-briefing" : ""}${isValePelotization ? " portfolio-detail-page-vale-pelotization" : ""}`}>
       <header className="site-header detail-site-header">
-        <a className="brand" href="/#home" aria-label="Rodrigo Cafiero — home">
+        <a className="brand" href="/#home" aria-label="Rodrigo Lanzadera — home">
           <span className="brand-dot" aria-hidden="true" />
-          <span className="brand-copy"><strong>Rodrigo Cafiero</strong></span>
+          <span className="brand-copy"><strong>Rodrigo Lanzadera</strong></span>
         </a>
         <a className="header-cta" href={linkedinUrl} target="_blank" rel="noreferrer">LinkedIn <ArrowUpRight size={15} aria-hidden="true" /></a>
       </header>
