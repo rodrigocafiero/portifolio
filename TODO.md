@@ -7,7 +7,7 @@
   - Keep the entire interface and metadata in English.
   - Use the supplied “Hi, I’m Rodrigo Lanzadera”, “UI/UX Designer”, and “Designers, Interactive Design, User experience and Wireframing” text.
   - Preserve verbatim: “UI/UX Designer with over 10 years of experience in creating intuitive and scalable interfaces, combining visual design, usability, and accessibility to enhance digital product conversion. Specialist in Design Systems, Interactive Prototyping, Usability Testing, and Motion Design, working on projects for mobile apps, web platforms, and internal systems. Extensive experience in the financial, healthcare, and technology sectors, ensuring consistency and efficiency in user experience. Advanced proficiency in Figma, Adobe XD, Sketch, Design Thinking, Lean UX, HTML, and CSS, along with agile practices for digital product development. Open to challenges as a Lead UI Designer or Senior Analyst, with a preference for remote opportunities.”
-  - All contact links point to Rodrigo’s LinkedIn: `https://www.linkedin.com/in/rodrigo-cafiero/`.
+  - All contact links point to Rodrigo’s LinkedIn: `https://www.linkedin.com/in/rodrigo-cafiero`.
 
 - [x] **Twelve portfolio cards and internal case pages**
   - Change “Atuação” to “Portfolio” and “CONTEXTOS DE PRODUTO” to “PORTFOLIO”. Show Vale - App Checklist - UX/UI Design; Ebac Games - UX Design; Vocalmeet - UX/UI Design; TIM Smart Briefing - UI/UX Design; Vale Pelotization - UI/UX Design; Eletrobras - Design System; Impar - Design System; CCR - UX/UI Design; AGIBANK - UI/UX Design; Brasil Center - UI/UX Design; Prio - UI Design; PetraGold - UI Design.

@@ -664,4 +664,4 @@ export const portfolioProjects: PortfolioProject[] = [
   }
 ];
 
-export const linkedinUrl = "https://www.linkedin.com/in/rodrigo-cafiero/";
+export const linkedinUrl = "https://www.linkedin.com/in/rodrigo-cafiero";
