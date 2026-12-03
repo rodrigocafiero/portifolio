@@ -34,9 +34,9 @@ export default function Home() {
   return (
     <main>
       <header className="site-header">
-        <a className="brand" href="#home" aria-label="Rodrigo Lanzadera — home">
+        <a className="brand" href="#home" aria-label="Rodrigo Cafiero — home">
           <span className="brand-dot" aria-hidden="true" />
-          <span className="brand-copy"><strong>Rodrigo Lanzadera</strong></span>
+          <span className="brand-copy"><strong>Rodrigo Cafiero</strong></span>
         </a>
         <nav className={`main-nav${menuOpen ? " is-open" : ""}`} aria-label="Main navigation">
           {navigation.map((item) => <a key={item.href} href={item.href} onClick={() => setMenuOpen(false)}>{item.label}</a>)}
@@ -64,13 +64,13 @@ export default function Home() {
           </div>
         </div>
 
-        <div className="hero-portrait" aria-label="Portrait of Rodrigo Lanzadera">
+        <div className="hero-portrait" aria-label="Portrait of Rodrigo Cafiero">
           <div className="portrait-decoration" aria-hidden="true">
             <span className="portrait-square portrait-square-back" />
             <span className="portrait-square portrait-square-front" />
           </div>
           <div className="portrait-frame">
-            <img src="/manus-storage/rodrigo-lanzadera_f116eeb7.png" alt="Portrait of Rodrigo Lanzadera by the sea" fetchPriority="high" />
+            <img src="/manus-storage/rodrigo-cafiero_f116eeb7.png" alt="Portrait of Rodrigo Cafiero by the sea" fetchPriority="high" />
           </div>
         </div>
 
@@ -92,7 +92,7 @@ export default function Home() {
         <div className="section-kicker"><span>01</span><span>WHO I AM</span><span className="kicker-rule" /></div>
         <div className="about-layout">
           <div className="about-heading-block">
-            <h2 id="about-title">Hi, I’m <span>Rodrigo Lanzadera</span></h2>
+            <h2 id="about-title">Hi, I’m <span>Rodrigo Cafiero</span></h2>
             <p className="about-role">UI/UX Designer</p>
             <p className="about-tagline">Designers, Interactive Design, User experience and Wireframing</p>
           </div>
@@ -180,13 +180,13 @@ export default function Home() {
       </section>
 
       <footer className="site-footer page-shell">
-        <a className="footer-brand" href="#home"><span className="brand-dot" aria-hidden="true" /> Rodrigo Lanzadera</a>
+        <a className="footer-brand" href="#home"><span className="brand-dot" aria-hidden="true" /> Rodrigo Cafiero</a>
         <span>UX/UI DESIGNER <span className="footer-dot">·</span> PERSONAL PORTFOLIO</span>
         <div className="footer-links">
           <a className="linkedin-footer" href={linkedinUrl} target="_blank" rel="noreferrer">LINKEDIN <ArrowUpRight size={14} aria-hidden="true" /></a>
           <a className="back-to-top" href="#home">BACK TO TOP <ArrowUpRight size={14} aria-hidden="true" /></a>
         </div>
-        <span className="copyright">© 2026 Rodrigo Lanzadera</span>
+        <span className="copyright">© 2026 Rodrigo Cafiero</span>
       </footer>
     </main>
   );

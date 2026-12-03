@@ -29,6 +29,7 @@ export interface PortfolioContentSection {
   subsections?: PortfolioContentSubsection[];
   steps?: Array<{ title: string; description: string }>;
   images?: PortfolioContentImage[];
+  imagesPosition?: "after-paragraphs" | "after-closing-paragraphs";
   actionLabel?: string;
 }
 
@@ -417,6 +418,12 @@ export const portfolioProjects: PortfolioProject[] = [
         ],
         "closingParagraphs": [
           "By implementing these strategies, I helped create a standardized, automated, and collaborative briefing process that streamlines project requests and improves team efficiency."
+        ],
+        "imagesPosition": "after-closing-paragraphs",
+        "images": [
+          { "src": "/tim-smart-briefing-tablet.webp", "alt": "TIM Smart Briefing project interface displayed on two tablets" },
+          { "src": "/tim-smart-briefing-laptop.png", "alt": "TIM Smart Briefing project form displayed on a laptop in a workspace" },
+          { "src": "/tim-smart-briefing-gpo.png", "alt": "TIM GPO initiative dashboard, project tracking, and portfolio screens arranged on a blue background" }
         ]
       }
     ],

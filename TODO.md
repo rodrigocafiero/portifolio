@@ -1,13 +1,13 @@
-# TODO — Rodrigo Lanzadera UX/UI Portfolio
+# TODO — Rodrigo Cafiero UX/UI Portfolio
 
 - [x] **Portfolio foundation and visual direction**
   - Personal UX/UI portfolio adapted from the supplied Rexon reference at `https://www.hiveart.xyz/rexon/rexon/index.html`, using the responsive charcoal/mint visual system.
 
 - [x] **English interface, supplied biography, and LinkedIn contacts**
   - Keep the entire interface and metadata in English.
-  - Use the supplied “Hi, I’m Rodrigo Lanzadera”, “UI/UX Designer”, and “Designers, Interactive Design, User experience and Wireframing” text.
+  - Use the supplied “Hi, I’m Rodrigo Cafiero”, “UI/UX Designer”, and “Designers, Interactive Design, User experience and Wireframing” text.
   - Preserve verbatim: “UI/UX Designer with over 10 years of experience in creating intuitive and scalable interfaces, combining visual design, usability, and accessibility to enhance digital product conversion. Specialist in Design Systems, Interactive Prototyping, Usability Testing, and Motion Design, working on projects for mobile apps, web platforms, and internal systems. Extensive experience in the financial, healthcare, and technology sectors, ensuring consistency and efficiency in user experience. Advanced proficiency in Figma, Adobe XD, Sketch, Design Thinking, Lean UX, HTML, and CSS, along with agile practices for digital product development. Open to challenges as a Lead UI Designer or Senior Analyst, with a preference for remote opportunities.”
-  - All contact links point to Rodrigo’s LinkedIn: `https://www.linkedin.com/in/rodrigo-cafiero`.
+  - The About “Connect with me on LinkedIn” link, the “Connect on LinkedIn” contact button, and the footer “LINKEDIN” link use `https://www.linkedin.com/in/rodrigo-cafiero` with no trailing slash; preserve their text, arrow icons, and styling.
 
 - [x] **Twelve portfolio cards and internal case pages**
   - Change “Atuação” to “Portfolio” and “CONTEXTOS DE PRODUTO” to “PORTFOLIO”. Show Vale - App Checklist - UX/UI Design; Ebac Games - UX Design; Vocalmeet - UX/UI Design; TIM Smart Briefing - UI/UX Design; Vale Pelotization - UI/UX Design; Eletrobras - Design System; Impar - Design System; CCR - UX/UI Design; AGIBANK - UI/UX Design; Brasil Center - UI/UX Design; Prio - UI Design; PetraGold - UI Design.
@@ -16,7 +16,7 @@
 
 - [x] **Full portrait treatment and wordmark**
   - Use Rodrigo’s supplied beach portrait in the complete original 2:3 frame, with animated mint-green squares behind it.
-  - The wordmark contains only “Rodrigo Lanzadera”, preceded by a mint dot.
+  - The wordmark contains only “Rodrigo Cafiero”, preceded by a mint dot.
 
 - [x] **Dynamic detail routing and static fallback**
   - Register `/portfolio/:slug` in Wouter and `client/public/manus-routes.json`, and configure the static `/portfolio/*` fallback for case URLs. Do not publish unless requested.
@@ -44,7 +44,7 @@
   - Use 16px for body text on every internal portfolio page on desktop and mobile, including content lists, Role/Tools field labels and values, and every `<li>` element throughout the site.
 
 - [x] **Uppercase header wordmark**
-  - Display the existing “Rodrigo Lanzadera” name in the main header logo in uppercase; preserve the existing name, mint dot and other navigation labels.
+  - Display the existing “Rodrigo Cafiero” name in the main header logo in uppercase; preserve the existing name, mint dot and other navigation labels.
 
 - [x] **Vocalmeet: supplied Pipedrive benchmark image**
   - Place the supplied `Piperdrive.png` immediately before the “Pipedrive: Productivity and Clarity in CRM” heading in the Discovery benchmark content; preserve the image proportions and all existing text and subsection order.
@@ -106,3 +106,15 @@
   - Include the user-provided “UX/UI Design - App MEV” Google Slides deck on `/portfolio/vale-app-checklist` in a responsive 16:9, read-only viewer.
   - Start the viewer on the supplied slide `id.g349534adf13_0_46` and provide an “Open presentation” link to the original deck: `https://docs.google.com/presentation/d/1I3p16tpKPqn6Mj03_7Yx-N1_v5XBJraYb5JLF6flDvM/edit?slide=id.g349534adf13_0_46#slide=id.g349534adf13_0_46`.
   - Keep Vale’s current overview, objectives, features, contributions, images, route and other source-link behavior unchanged; do not add this presentation to other project pages or edit the deck itself.
+
+- [x] **TIM Smart Briefing: imagens após o encerramento do projeto**
+  - Incluir `25083318_i_tablet_10copy.webp` e `7426114_3617505copy.png` em `/portfolio/tim-smart-briefing`, imediatamente após o parágrafo de conclusão iniciado por “By implementing these strategies”; preservar as imagens inteiras, responsivas e no mesmo padrão visual dos demais cases, mantendo o texto e o botão View Prototype.
+
+- [x] **Imagens sem moldura nos cases Vocalmeet e TIM**
+  - Remover borda, fundo e moldura dos contêineres de imagem desses dois cases; preservar proporções, responsividade, ordem e imagens de todos os demais projetos.
+
+- [x] **Alinhamento do botão View Prototype no case Ebac Games**
+  - Alinhar o botão ao fluxo do texto principal do case, mantendo o link e o estilo do botão.
+
+- [x] **TIM Smart Briefing: terceira imagem fornecida**
+  - Incluir `PortifolioTIM-GPOcopy.png` depois das duas imagens existentes no grupo posicionado após o parágrafo de conclusão do case TIM; manter as três imagens responsivas e sem alterar o texto.

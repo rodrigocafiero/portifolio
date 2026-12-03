@@ -2,7 +2,7 @@ import { useEffect } from "react";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
 import { useRoute } from "wouter";
 import { linkedinUrl, portfolioProjects } from "../data/portfolioProjects";
-import type { PortfolioContentItem, PortfolioContentSection, PortfolioContentSubsection } from "../data/portfolioProjects";
+import type { PortfolioContentImage, PortfolioContentItem, PortfolioContentSection, PortfolioContentSubsection } from "../data/portfolioProjects";
 
 function ContentItems({ items }: { items: Array<string | PortfolioContentItem> }) {
   return (
@@ -17,6 +17,18 @@ function ContentItems({ items }: { items: Array<string | PortfolioContentItem> }
 function InlineText({ text }: { text: string }) {
   const parts = text.split(/(\*\*.+?\*\*)/g);
   return <>{parts.map((part, index) => part.startsWith("**") && part.endsWith("**") ? <strong key={index}>{part.slice(2, -2)}</strong> : part)}</>;
+}
+
+function ContentImages({ title, images }: { title: string; images: PortfolioContentImage[] }) {
+  return (
+    <div className="case-inline-gallery" aria-label={`Images for ${title}`}>
+      {images.map((image) => (
+        <figure className={`case-inline-image${image.size === "large" ? " case-inline-image-large" : ""}`} key={image.src}>
+          <img src={image.src} alt={image.alt} loading="lazy" />
+        </figure>
+      ))}
+    </div>
+  );
 }
 
 function ContentSubsection({ section, depth = 0 }: { section: PortfolioContentSubsection; depth?: number }) {
@@ -49,6 +61,7 @@ function CaseContent({ text, sections, prototypeUrl }: { text: string; sections?
           <section className="case-content-section" key={section.title}>
             <h2>{section.title}</h2>
             {section.paragraphs?.map((paragraph, index) => <p key={index}><InlineText text={paragraph} /></p>)}
+            {section.imagesPosition === "after-paragraphs" && section.images && <ContentImages title={section.title} images={section.images} />}
             {section.fields && (
               <ul className="case-content-fields">
                 {section.fields.map((field) => (
@@ -73,16 +86,9 @@ function CaseContent({ text, sections, prototypeUrl }: { text: string; sections?
                 ))}
               </ol>
             )}
-            {section.images && (
-              <div className="case-inline-gallery" aria-label={`Images for ${section.title}`}>
-                {section.images.map((image) => (
-                  <figure className={`case-inline-image${image.size === "large" ? " case-inline-image-large" : ""}`} key={image.src}>
-                    <img src={image.src} alt={image.alt} loading="lazy" />
-                  </figure>
-                ))}
-              </div>
-            )}
+            {section.images && !section.imagesPosition && <ContentImages title={section.title} images={section.images} />}
             {section.closingParagraphs?.map((paragraph, index) => <p className="case-content-closing" key={`closing-${index}`}><InlineText text={paragraph} /></p>)}
+            {section.imagesPosition === "after-closing-paragraphs" && section.images && <ContentImages title={section.title} images={section.images} />}
           </section>
         ))}
       </div>
@@ -107,8 +113,8 @@ export default function PortfolioDetail() {
   const project = matched ? portfolioProjects.find((item) => item.slug === params?.slug) : undefined;
 
   useEffect(() => {
-    document.title = project ? `${project.title} — Rodrigo Lanzadera` : "Portfolio — Rodrigo Lanzadera";
-    return () => { document.title = "Rodrigo Lanzadera — UX/UI Designer"; };
+    document.title = project ? `${project.title} — Rodrigo Cafiero` : "Portfolio — Rodrigo Cafiero";
+    return () => { document.title = "Rodrigo Cafiero — UX/UI Designer"; };
   }, [project]);
 
   if (!project) {
@@ -132,9 +138,9 @@ export default function PortfolioDetail() {
   return (
     <main className={`portfolio-detail-page${isVocalmeet ? " portfolio-detail-page-vocalmeet" : ""}${isTimSmartBriefing ? " portfolio-detail-page-tim-smart-briefing" : ""}${isValePelotization ? " portfolio-detail-page-vale-pelotization" : ""}`}>
       <header className="site-header detail-site-header">
-        <a className="brand" href="/#home" aria-label="Rodrigo Lanzadera — home">
+        <a className="brand" href="/#home" aria-label="Rodrigo Cafiero — home">
           <span className="brand-dot" aria-hidden="true" />
-          <span className="brand-copy"><strong>Rodrigo Lanzadera</strong></span>
+          <span className="brand-copy"><strong>Rodrigo Cafiero</strong></span>
         </a>
         <a className="header-cta" href={linkedinUrl} target="_blank" rel="noreferrer">LinkedIn <ArrowUpRight size={15} aria-hidden="true" /></a>
       </header>
@@ -171,11 +177,7 @@ export default function PortfolioDetail() {
         {!isVocalmeet && !isValeChecklist && !isValePelotization && (
           <div className="detail-body-aside">
             <p className="section-kicker"><span>{isEbacGames ? "01" : project.number}</span><span>CASE STUDY</span><span className="kicker-rule" /></p>
-            {isEbacGames && project.prototypeUrl ? (
-              <a className="button button-secondary case-prototype-button" href={project.prototypeUrl} target="_blank" rel="noreferrer">
-                View Prototype <ArrowUpRight size={16} aria-hidden="true" />
-              </a>
-            ) : !isValeChecklist && !isTimSmartBriefing && (
+            {!isEbacGames && !isValeChecklist && !isTimSmartBriefing && (
               <a className="underlined-link" href={project.sourceUrl} target="_blank" rel="noreferrer">View original case on Notion <ArrowUpRight size={15} aria-hidden="true" /></a>
             )}
           </div>
@@ -188,6 +190,11 @@ export default function PortfolioDetail() {
               <p>The public case details were not available during this review. Visit the original Notion page to see whether more information is available.</p>
               <a className="button button-secondary" href={project.sourceUrl} target="_blank" rel="noreferrer">Open original case <ArrowUpRight size={16} aria-hidden="true" /></a>
             </div>
+          )}
+          {isEbacGames && project.prototypeUrl && (
+            <a className="button button-secondary case-prototype-button ebac-prototype-button" href={project.prototypeUrl} target="_blank" rel="noreferrer">
+              View Prototype <ArrowUpRight size={16} aria-hidden="true" />
+            </a>
           )}
         </div>
       {project.presentation && (

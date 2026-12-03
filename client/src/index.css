@@ -470,3 +470,21 @@ h1, h2, h3, p { margin-top: 0; }
 /* Keep paragraph typography consistent across every page and breakpoint. */
 p { font-size: 16px !important; }
 li { font-size: 16px !important; }
+
+
+/* Keep Vocalmeet and TIM case imagery frameless and transparent. */
+.portfolio-detail-page-vocalmeet .detail-image,
+.portfolio-detail-page-vocalmeet .case-subsection-image,
+.portfolio-detail-page-vocalmeet .case-inline-image,
+.portfolio-detail-page-tim-smart-briefing .detail-image,
+.portfolio-detail-page-tim-smart-briefing .case-subsection-image,
+.portfolio-detail-page-tim-smart-briefing .case-inline-image {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+.portfolio-detail-page-vocalmeet .detail-image img,
+.portfolio-detail-page-tim-smart-briefing .detail-image img {
+  background: transparent;
+}
+.ebac-prototype-button { margin-top: 16px; }
