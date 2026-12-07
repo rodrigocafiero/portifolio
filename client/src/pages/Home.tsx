@@ -70,7 +70,7 @@ export default function Home() {
             <span className="portrait-square portrait-square-front" />
           </div>
           <div className="portrait-frame">
-            <img src="/manus-storage/rodrigo-cafiero_f116eeb7.png" alt="Portrait of Rodrigo Cafiero by the sea" fetchPriority="high" />
+            <img src="/manus-storage/rodrigo-lanzadera_f116eeb7.png" alt="Portrait of Rodrigo Cafiero by the sea" fetchPriority="high" />
           </div>
         </div>
 
