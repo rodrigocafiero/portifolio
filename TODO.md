@@ -118,3 +118,7 @@
 
 - [x] **TIM Smart Briefing: terceira imagem fornecida**
   - Incluir `PortifolioTIM-GPOcopy.png` depois das duas imagens existentes no grupo posicionado após o parágrafo de conclusão do case TIM; manter as três imagens responsivas e sem alterar o texto.
+
+
+- [x] **TIM Smart Briefing: captura da tela Iniciativas**
+  - Adicionar `Home-Iniciativas2.png` como `/tim-smart-briefing-iniciativas.png` depois da imagem GPO, no fim da galeria após o parágrafo de conclusão de `/portfolio/tim-smart-briefing`, preservando proporções e conteúdo existente.

@@ -423,7 +423,8 @@ export const portfolioProjects: PortfolioProject[] = [
         "images": [
           { "src": "/tim-smart-briefing-tablet.webp", "alt": "TIM Smart Briefing project interface displayed on two tablets" },
           { "src": "/tim-smart-briefing-laptop.png", "alt": "TIM Smart Briefing project form displayed on a laptop in a workspace" },
-          { "src": "/tim-smart-briefing-gpo.png", "alt": "TIM GPO initiative dashboard, project tracking, and portfolio screens arranged on a blue background" }
+          { "src": "/tim-smart-briefing-gpo.png", "alt": "TIM GPO initiative dashboard, project tracking, and portfolio screens arranged on a blue background" },
+          { "src": "/tim-smart-briefing-iniciativas.png", "alt": "TIM GPO initiatives screen with search, filters, initiative status, and tracking table" }
         ]
       }
     ],
