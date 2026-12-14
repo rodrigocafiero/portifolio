@@ -122,3 +122,7 @@
 
 - [x] **TIM Smart Briefing: captura da tela Iniciativas**
   - Adicionar `Home-Iniciativas2.png` como `/tim-smart-briefing-iniciativas.png` depois da imagem GPO, no fim da galeria após o parágrafo de conclusão de `/portfolio/tim-smart-briefing`, preservando proporções e conteúdo existente.
+
+
+- [x] **TIM Smart Briefing: captura da tela Priorização**
+  - Adicionar `Home-Priorização2.png` como `/tim-smart-briefing-priorizacao.png` depois da tela Iniciativas, no fim da galeria de `/portfolio/tim-smart-briefing`, preservando proporções e conteúdo existente.

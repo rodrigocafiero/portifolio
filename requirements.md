@@ -10,4 +10,4 @@
 - Keep the case conclusion and prototype action unchanged.
 - Place the case image gallery after the conclusion paragraph. Preserve the current image order and append new user-supplied images after the existing final image.
 - Show images responsively without cropping and in the existing visual style.
-- Current gallery order: tablet, laptop, GPO initiatives dashboard, then the supplied Initiativas screenshot (`/tim-smart-briefing-iniciativas.png`).
+- Current gallery order: tablet, laptop, GPO initiatives dashboard, Initiativas screenshot (`/tim-smart-briefing-iniciativas.png`), then the supplied Priorização screenshot (`/tim-smart-briefing-priorizacao.png`).
